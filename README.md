@@ -2,40 +2,33 @@
 
 **B.Sc. Computer Science Student | Aspiring Software Developer | Mumbai, India**
 
-I’m a computer science student interested in building practical, user-friendly web applications. I enjoy learning how products are designed, developed, and improved — from frontend interfaces to backend logic.
+I'm a computer science student interested in software development and building practical, user-friendly applications. I'm developing my programming, problem-solving, and software engineering skills through structured learning and hands-on practice.
 
 ## About Me
 
 - 🎓 Pursuing B.Sc. in Computer Science (expected graduation: 2027)
 - 💻 Interested in software development and full-stack web development
-- 🌱 Currently strengthening my programming, problem-solving, and database skills
-- 🤝 Open to internships, collaborative projects, and learning opportunities
+- 🌱 Strengthening my programming, database, and problem-solving fundamentals
+- 🤝 Open to internships, collaborative learning, and entry-level opportunities
 
-## Tech Stack
+## Technical Skills
 
 **Languages:** Python · Java · SQL · PHP  
-**Web:** HTML5 · CSS3 · JavaScript · Tailwind CSS  
-**Databases:** MySQL  
+**Web:** HTML · CSS · JavaScript · Tailwind CSS  
+**Database:** MySQL  
 **Tools:** Git · GitHub
 
-## Selected Projects
+## Current Focus
 
-### [GetOnDeal](https://github.com/Ankita-Singh-Codes/getondeal-app)
-A modular PHP-based landing-page implementation for a discovery and booking platform.
+- Practising Python and Java programming
+- Improving SQL and database fundamentals
+- Learning data structures and algorithms
+- Building consistent Git and GitHub workflows
+- Improving code readability and project documentation
 
-**Tech:** PHP 8, HTML5, CSS3, Tailwind utilities, JavaScript
+## Projects
 
-### [FakeStop](https://github.com/Ankita-Singh-Codes/fakestop)
-A Next.js web project scaffolded with v0.
-
-**Tech:** Next.js, React, TypeScript
-
-## What I'm Working On
-
-- Improving my Python, Java, SQL, and DSA fundamentals
-- Building responsive web experiences
-- Writing cleaner, more maintainable code
-- Practising Git workflows and documenting projects
+I'm reorganizing and reviewing my existing project repositories. I'll feature projects here once their code, documentation, and setup instructions are ready for others to review.
 
 ## Connect
 
@@ -43,4 +36,4 @@ A Next.js web project scaffolded with v0.
 
 ---
 
-*Always learning. Always building.*
+*Learning consistently. Building with purpose.*
