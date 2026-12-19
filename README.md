@@ -26,7 +26,7 @@ A modular PHP-based landing-page implementation for a discovery and booking plat
 **Tech:** PHP 8, HTML5, CSS3, Tailwind utilities, JavaScript
 
 ### [FakeStop](https://github.com/Ankita-Singh-Codes/fakestop)
-A Next.js project scaffolded with v0; an ongoing web-development project.
+A Next.js web project scaffolded with v0.
 
 **Tech:** Next.js, React, TypeScript
 
@@ -40,7 +40,6 @@ A Next.js project scaffolded with v0; an ongoing web-development project.
 ## Connect
 
 - **GitHub:** [@Ankita-Singh-Codes](https://github.com/Ankita-Singh-Codes)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
 
 ---
 
