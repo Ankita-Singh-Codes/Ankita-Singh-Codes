@@ -2,33 +2,34 @@
 
 **B.Sc. Computer Science Student | Aspiring Software Developer | Mumbai, India**
 
-I'm a computer science student interested in software development and building practical, user-friendly applications. I'm developing my programming, problem-solving, and software engineering skills through structured learning and hands-on practice.
+I’m a computer science student focused on building practical software and strengthening my foundations in programming, problem-solving, and web development.
 
 ## About Me
 
-- 🎓 Pursuing B.Sc. in Computer Science (expected graduation: 2027)
-- 💻 Interested in software development and full-stack web development
-- 🌱 Strengthening my programming, database, and problem-solving fundamentals
-- 🤝 Open to internships, collaborative learning, and entry-level opportunities
+- 🎓 Pursuing a B.Sc. in Computer Science (expected graduation: 2027)
+- 💻 Interested in software engineering and full-stack web development
+- 🧩 Learning by building projects and solving programming problems
+- 🤝 Open to internships, collaborative projects, and opportunities to learn from developers
 
-## Technical Skills
+## Tech Stack
 
-**Languages:** Python · Java · SQL · PHP  
-**Web:** HTML · CSS · JavaScript · Tailwind CSS  
-**Database:** MySQL  
-**Tools:** Git · GitHub
+- **Languages:** Python, Java, JavaScript, PHP, SQL
+- **Frontend:** HTML, CSS, Tailwind CSS
+- **Backend:** PHP
+- **Database:** MySQL
+- **Tools:** Git, GitHub
 
 ## Current Focus
 
-- Practising Python and Java programming
-- Improving SQL and database fundamentals
-- Learning data structures and algorithms
-- Building consistent Git and GitHub workflows
-- Improving code readability and project documentation
+- Improving Python and Java fundamentals
+- Practising data structures and algorithms
+- Strengthening SQL and database concepts
+- Building and documenting web development projects
+- Writing readable, maintainable code and using Git effectively
 
 ## Projects
 
-I'm reorganizing and reviewing my existing project repositories. I'll feature projects here once their code, documentation, and setup instructions are ready for others to review.
+I’m currently developing and refining personal projects. I’ll feature repositories here when their code, documentation, and setup instructions are ready for public review.
 
 ## Connect
 
